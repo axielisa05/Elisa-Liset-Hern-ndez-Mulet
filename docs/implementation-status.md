@@ -32,9 +32,9 @@ An empty schema is not evidence that the app is connected correctly. The client 
 
 ## Immediate dependency
 
-The existing Lovable project **Betweeneli New** must be linked to this existing GitHub repository using Lovable's GitHub integration. The sync must preserve the existing project and publish its current source into this repository; do not create a new Lovable project or replace the existing app.
+The official Lovable documentation confirms that Git Sync creates a new GitHub repository for a project and cannot link that project to an existing repository. Therefore, do not try to attach Lovable directly to this documentation repository. In the existing Lovable project **Betweeneli New**, connect GitHub and allow Lovable to create its own repository under the intended GitHub account. Keep that generated repository private. This does not create a second app; it creates the Git source repository for the existing app. Preserve this documentation repository unchanged. Once the Lovable-generated repository is available to the connected GitHub integration, inspect its source. Then decide on a safe source-of-truth arrangement; do not copy code into this repository or change sync targets until the full tree and history have been reviewed.
 
-After the first sync, inspect the complete tree and identify the actual framework, dependencies, navigation, environment variable names, Supabase client, and existing screens before modifying source or database.
+After Lovable creates its Git repository, inspect the complete tree and identify the actual framework, dependencies, navigation, environment variable names, Supabase client, and existing screens before modifying source or database. Lovable documentation: https://docs.lovable.dev/introduction/support-policy and https://docs.lovable.dev/introduction/faq.
 
 ## Safety boundaries
 
