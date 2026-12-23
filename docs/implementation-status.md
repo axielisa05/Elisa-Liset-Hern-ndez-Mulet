@@ -50,6 +50,7 @@ After synchronization, inspect the complete tree and identify the actual framewo
 
 - `docs/phase-1-test-matrix.md`: functional, security, privacy, accessibility, localization, resilience, and build acceptance checks.
 - `docs/privacy-security-threat-model.md`: data classification, threat actors, trust boundaries, mandatory controls, privacy safeguards, and incident response baseline.
+- `docs/onboarding-account-experience.md`: screen-by-screen onboarding, account/authentication journey, consent, profile, privacy, navigation, accessibility, localization, resilience, and acceptance checklist.
 - `docs/phase-1-execution-plan.md` links both references.
 
 These documents define work and evidence requirements; they do not mean the application features or tests have been implemented.
