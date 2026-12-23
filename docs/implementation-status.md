@@ -53,6 +53,7 @@ After synchronization, inspect the complete tree and identify the actual framewo
 - `docs/onboarding-account-experience.md`: screen-by-screen onboarding, account/authentication journey, consent, profile, privacy, navigation, accessibility, localization, resilience, and acceptance checklist.
 - `docs/visual-identity-design-system.md`: brand direction, provisional palette, typography, layout, reusable components, screen composition, light/dark themes, motion, imagery, accessibility, and design review checklist.
 - `docs/visual-screen-blueprints.md`: screen-by-screen layouts for welcome, authentication, age/consent, profile, privacy, home, profile/settings, plus component states, navigation, and design QA.
+- `docs/interface-microcopy-es-en.md`: proposed Spanish/English interface strings for onboarding, authentication, consent, profile, privacy, home, safety, and error states; legal copy remains separate and unapproved.
 - `docs/phase-1-execution-plan.md` links the test and threat-model references.
 
 These documents define work and evidence requirements; they do not mean the application features or tests have been implemented.
