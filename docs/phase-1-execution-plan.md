@@ -74,3 +74,7 @@ Do not add connections, messages, groups, trips, events, courses, payments, or o
 ## Explicitly deferred decisions
 
 Keep assistant naming, logo finalization, Premium pricing/benefits, payment provider, commissions, age/identity verification provider, media retention periods, translation/call providers, travel licensing, budget, legal text, domain/trademark, and operational SLAs configurable and pending. Do not spend money or activate payments.
+
+## Verification reference
+
+Use [the Phase 1 verification and acceptance matrix](phase-1-test-matrix.md) to record functional, privacy, security, accessibility, localization, and build evidence before any real-user pilot. The matrix is a plan; do not mark checks as passed until they have been executed against the recovered application source and a separate Supabase test project.
