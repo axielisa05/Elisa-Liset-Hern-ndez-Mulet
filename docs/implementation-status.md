@@ -45,3 +45,12 @@ After synchronization, inspect the complete tree and identify the actual framewo
 - Do not create business tables or policies until the existing app source and actual access patterns are understood.
 - Never assign the owner role from client-side input or user-editable metadata. Confirm the owner's verified Supabase Auth UID through a trusted process before granting the role.
 - Do not publish, enable payments, buy services, or change production settings without explicit approval.
+
+## Documentation completed in the Phase 1 work branch
+
+- `docs/phase-1-test-matrix.md`: functional, security, privacy, accessibility, localization, resilience, and build acceptance checks.
+- `docs/privacy-security-threat-model.md`: data classification, threat actors, trust boundaries, mandatory controls, privacy safeguards, and incident response baseline.
+- `docs/phase-1-execution-plan.md` links both references.
+
+These documents define work and evidence requirements; they do not mean the application features or tests have been implemented.
+
