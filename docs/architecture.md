@@ -2,7 +2,7 @@
 
 ## Current state
 
-- Existing product workspace: Lovable project **Betweeneli New**.
+- Existing product workspace: Lovable project **Betweeneli**, owned by **Elisa Liset Hernández Mulet**.
 - Lovable Cloud is not being used; the user has connected an existing Supabase project.
 - Supabase project: `qegimhihvohyfkazverc`, region `us-west-2`, status verified active.
 - At the last inspection, the Supabase project had no application tables, migrations, or Edge Functions.
@@ -31,7 +31,7 @@ Non-negotiable principles:
 
 ## Delivery sequence
 
-1. **Recover and inspect the existing source.** Connect/synchronize the existing Lovable project with this repository. Inspect package manifests, framework, routes, assets, environment variable names, and current Supabase client setup. Never copy secret values into Git.
+1. **Recover and inspect the existing source.** Use Lovable Git Sync in the existing Betweeneli project. Lovable creates a new GitHub source repository rather than connecting to this pre-existing documentation repository; preserve both until the source is inspected. Inspect package manifests, framework, routes, assets, environment variable names, and current Supabase client setup. Never copy secret values into Git.
 2. **Foundations.** Establish navigation, onboarding, authentication, profiles, language preferences, privacy settings, versioned consent, roles, and secure owner bootstrap.
 3. **Connections.** Add discovery, requests, connections, favorites, blocking, messaging, and notifications with safety controls.
 4. **Community.** Add groups, trips, events, registrations, and waitlists.
