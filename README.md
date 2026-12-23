@@ -1,5 +1,8 @@
 # Betweeneli
 
+**Existing Lovable project:** Betweeneli  
+**Project owner:** Elisa Liset Hernández Mulet
+
 Betweeneli is a bilingual (Spanish/English) mobile community for adult women, including trans women. It is not a dating app.
 
 ## Product principles
