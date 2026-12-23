@@ -78,3 +78,7 @@ Keep assistant naming, logo finalization, Premium pricing/benefits, payment prov
 ## Verification reference
 
 Use [the Phase 1 verification and acceptance matrix](phase-1-test-matrix.md) to record functional, privacy, security, accessibility, localization, and build evidence before any real-user pilot. The matrix is a plan; do not mark checks as passed until they have been executed against the recovered application source and a separate Supabase test project.
+
+## Privacy and security design reference
+
+Use [the privacy and security threat model](privacy-security-threat-model.md) alongside the acceptance matrix. It identifies trust boundaries, sensitive data classes, abuse cases, minimum controls, and decisions that must remain pending rather than being guessed. This is a design baseline, not proof of implementation.
