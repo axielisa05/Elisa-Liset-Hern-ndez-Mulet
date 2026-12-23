@@ -5,10 +5,12 @@ This plan follows the master specification. It preserves the full product vision
 ## Phase 1 — foundations (current priority)
 
 ### Gate 0 — recover the existing app source
-1. Synchronize the existing Lovable project `Betweeneli New` with this repository.
-2. Confirm the sync has not created a second project or overwritten existing source.
-3. Inventory the source tree, framework, package manager, lockfile, app entry point, navigation, theme, Supabase client, and environment variables.
-4. Run the project's existing checks before making changes and record the baseline.
+1. In the existing Lovable project `Betweeneli New`, use Lovable Git Sync. Lovable creates a new repository; it cannot connect the project directly to this already-existing repository.
+2. Select the intended GitHub account and keep the Lovable-generated repository private. This is not a second app; it is the Git source for the existing Lovable app.
+3. Preserve this current documentation repository. Do not copy, overwrite, rename, or delete anything until the generated source repository is inspected.
+4. Inventory the source tree, framework, package manager, lockfile, app entry point, navigation, theme, Supabase client, and environment variables.
+5. Run the project's existing checks before making changes and record the baseline.
+6. After inspection, choose a safe source-of-truth arrangement that preserves Lovable's supported sync behavior.
 
 **Exit criteria:** real application source is present in GitHub, its origin is understood, and the baseline can be reproduced.
 
